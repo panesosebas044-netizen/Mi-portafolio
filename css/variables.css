@@ -1,0 +1,76 @@
+/*======================================
+COLORS
+======================================*/
+
+:root{
+
+    --primary:#4f46e5;
+    --primary-light:#6366f1;
+    --secondary:#8b5cf6;
+    --accent:#06b6d4;
+
+    --success:#22c55e;
+    --warning:#f59e0b;
+    --danger:#ef4444;
+
+    --white:#ffffff;
+
+    --background:#f8fafc;
+
+    --surface:#ffffff;
+
+    --border:#e2e8f0;
+
+    --text:#0f172a;
+
+    --text-light:#64748b;
+
+    --text-muted:#94a3b8;
+
+}
+
+/*======================================
+SHADOWS
+======================================*/
+
+:root{
+
+    --shadow-xs:
+        0 2px 6px rgba(15,23,42,.04);
+
+    --shadow-sm:
+        0 8px 20px rgba(15,23,42,.05);
+
+    --shadow-md:
+        0 18px 40px rgba(15,23,42,.08);
+
+    --shadow-lg:
+        0 30px 70px rgba(15,23,42,.12);
+
+}
+
+/*======================================
+RADIUS
+======================================*/
+
+:root{
+
+    --radius-sm:14px;
+
+    --radius-md:20px;
+
+    --radius-lg:28px;
+
+    --radius-xl:38px;
+
+}
+
+/*======================================
+TRANSITIONS
+======================================*/
+
+:root{
+
+    --transition:.35s ease;
+
+}
